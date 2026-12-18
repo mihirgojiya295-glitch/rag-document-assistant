@@ -1,0 +1,2 @@
+# Agentic AI
+An AI agent is a system that plans steps, uses tools, observes results, and works toward a goal. The ReAct pattern alternates reasoning and acting: think, call a tool, observe, and repeat. Multi agent systems split work between specialised roles such as planner, researcher, writer, and critic. Memory lets an agent remember facts and previous steps across a task. Guardrails limit unsafe actions, validate tool inputs, and require approval for sensitive operations. Good agents log every step so their behaviour can be inspected and debugged.
